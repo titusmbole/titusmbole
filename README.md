@@ -94,7 +94,7 @@ My portfolio, showcasing my work and contributions, is available on GitHub ([see
 
 ---
 ## 📊 GitHub Stats
-![Susan's GitHub stats](https://github-readme-stats.vercel.app/api?username=titusmbole&show_icons=true&theme=default)
+![Titus's GitHub stats]([https://github-readme-stats.vercel.app/api?username=titusmbole](https://github-stats-extended.vercel.app/api?username=titusmbole&show_icons=true&theme=default)
 
 ---
 Thank you for taking the time to visit my GitHub profile! 🙏🏼
